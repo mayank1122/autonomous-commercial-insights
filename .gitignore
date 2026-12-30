@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+.env
+.env.*
+.mylogin.cnf
+
+data/*.csv
+database/load_data.sql
+
+logs/
+reports/
+submission/
+submission.zip
+
