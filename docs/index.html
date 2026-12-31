@@ -1,0 +1,457 @@
+
+    <!doctype html>
+    <html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport"
+              content="width=device-width,initial-scale=1">
+        <title>Commercial Insights Dashboard</title>
+        <style>
+    * {box-sizing:border-box}
+    body {
+        background:#f4f6f9;
+        font-family:system-ui, sans-serif;
+        color:#182435;
+        margin:0;
+    }
+    main {max-width:1250px;margin:auto;padding:36px}
+    header {
+        background:#142b47;color:white;
+        padding:30px;border-radius:16px;
+    }
+    h1 {margin:0 0 12px;font-size:30px}
+    h2 {margin:10px 0}
+    h3 {font-size:17px}
+    p {line-height:1.6}
+    .grid {
+        display:grid;
+        grid-template-columns:repeat(4,1fr);
+        gap:16px;margin:24px 0
+    }
+    .card,section {
+        background:white;
+        border-radius:12px;
+        padding:22px;
+        border:1px solid #e2e7ee;
+    }
+    section {margin:20px 0}
+    .label,small {color:#687688;font-size:13px}
+    .positive {color:#15803d;font-weight:600}
+    .negative {color:#dc2626;font-weight:600}
+    table {width:100%;border-collapse:collapse}
+    th,td {
+        padding:13px;text-align:left;
+        border-bottom:1px solid #e5e7eb
+    }
+    th {background:#f4f6f9;font-size:13px}
+    .bar-row {margin:18px 0}
+    .bar-label {
+        display:flex;justify-content:space-between;
+        gap:12px;margin:6px 0
+    }
+    .track {
+        height:12px;background:#f1f5f9;
+        border-radius:6px;overflow:hidden
+    }
+    .bar {background:#dc2626;height:100%}
+    .insight {
+        padding:16px;
+        border:1px solid #e5e7eb;
+        border-radius:10px;
+        margin:12px 0
+    }
+    .badge {
+        background:#e6eef9;color:#1e40af;
+        padding:5px 10px;border-radius:6px;
+        font-size:12px
+    }
+    .evidence {color:#667085;font-size:12px}
+    .table-wrap {overflow-x:auto}
+    @media(max-width:800px) {
+        main {padding:16px}
+        .grid {grid-template-columns:1fr 1fr}
+    }
+    @media print {
+        body {background:white}
+        section,.card {break-inside:avoid}
+    }
+    </style>
+    </head>
+    <body>
+    <main>
+        <header>
+            <h1>Autonomous Commercial Insights</h1>
+            <p>
+                2026-11-01 to
+                2026-11-28
+                versus
+                2026-11-29 to
+                2026-12-26
+            </p>
+            <p>Reviewer decision: APPROVE</p>
+        </header>
+
+        <div class="grid">
+        <div class="card">
+            <div class="label">Revenue</div>
+            <h2>₹5,041,432</h2>
+            <span class="negative">-4.13%</span>
+            <p>Previous: ₹5,258,729</p>
+        </div>
+        
+        <div class="card">
+            <div class="label">Orders</div>
+            <h2>10,407</h2>
+            <span class="negative">-6.39%</span>
+            <p>Previous: 11,117</p>
+        </div>
+        
+        <div class="card">
+            <div class="label">Units Sold</div>
+            <h2>62,394</h2>
+            <span class="negative">-5.35%</span>
+            <p>Previous: 65,920</p>
+        </div>
+        
+        <div class="card">
+            <div class="label">Gross Profit</div>
+            <h2>₹1,015,299</h2>
+            <span class="negative">-3.86%</span>
+            <p>Previous: ₹1,056,024</p>
+        </div>
+        </div>
+
+        <section>
+            <h2>Executive Summary</h2>
+            <p>The commercial decline is concentrated at Anna Nagar, where visitor traffic fell by 24.38% and conversion declined by 1.98 percentage points. Growth at the other stores partially offset Anna Nagar&#x27;s losses. Dairy represents a separate commercial concern, particularly at HSR Layout, where recorded availability fell from 100% to 60.71% alongside a 28.29% decline in category revenue. Prioritize traffic recovery at Anna Nagar and Dairy availability restoration at HSR Layout, followed by targeted conversion improvements. Validate underlying causes through controlled interventions with predefined measurement and commercial decision criteria. Coordinate overlapping initiatives to avoid double-counting incremental benefits.</p>
+        </section>
+
+        <section>
+            <h2>Store Performance</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr>
+                        <th>Store</th><th>City</th>
+                        <th>Previous Revenue</th>
+                        <th>Current Revenue</th>
+                        <th>Growth</th><th>Change</th>
+                    </tr></thead>
+                    <tbody>
+        <tr>
+            <td>Anna Nagar</td>
+            <td>Chennai</td>
+            <td>₹1,329,046</td>
+            <td>₹979,001</td>
+            <td class="negative">-26.34%</td>
+            <td class="negative">
+                ₹-350,045
+            </td>
+        </tr>
+        
+        <tr>
+            <td>Indiranagar</td>
+            <td>Bengaluru</td>
+            <td>₹1,337,368</td>
+            <td>₹1,357,396</td>
+            <td class="positive">+1.50%</td>
+            <td class="positive">
+                ₹20,028
+            </td>
+        </tr>
+        
+        <tr>
+            <td>Velachery</td>
+            <td>Chennai</td>
+            <td>₹1,318,206</td>
+            <td>₹1,342,932</td>
+            <td class="positive">+1.88%</td>
+            <td class="positive">
+                ₹24,726
+            </td>
+        </tr>
+        
+        <tr>
+            <td>HSR Layout</td>
+            <td>Bengaluru</td>
+            <td>₹1,274,109</td>
+            <td>₹1,362,102</td>
+            <td class="positive">+6.91%</td>
+            <td class="positive">
+                ₹87,993
+            </td>
+        </tr>
+        </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Largest Revenue Declines</h2>
+            
+        <div class="bar-row">
+            <div class="bar-label">
+                Anna Nagar ·
+                Grocery
+                <strong>₹-181,159</strong>
+            </div>
+            <div class="track">
+                <div class="bar" style="width:100.0%"></div>
+            </div>
+        </div>
+        
+        <div class="bar-row">
+            <div class="bar-label">
+                Anna Nagar ·
+                Fruits
+                <strong>₹-64,624</strong>
+            </div>
+            <div class="track">
+                <div class="bar" style="width:35.67244198803536%"></div>
+            </div>
+        </div>
+        
+        <div class="bar-row">
+            <div class="bar-label">
+                HSR Layout ·
+                Dairy
+                <strong>₹-58,669</strong>
+            </div>
+            <div class="track">
+                <div class="bar" style="width:32.385269825498355%"></div>
+            </div>
+        </div>
+        
+        <div class="bar-row">
+            <div class="bar-label">
+                Anna Nagar ·
+                Dairy
+                <strong>₹-52,365</strong>
+            </div>
+            <div class="track">
+                <div class="bar" style="width:28.90572495118232%"></div>
+            </div>
+        </div>
+        
+        <div class="bar-row">
+            <div class="bar-label">
+                Anna Nagar ·
+                Vegetables
+                <strong>₹-27,994</strong>
+            </div>
+            <div class="track">
+                <div class="bar" style="width:15.45288317566775%"></div>
+            </div>
+        </div>
+        
+        </section>
+
+        <section>
+            <h2>AI-Generated Findings</h2>
+            
+        <div class="insight">
+            <h3>Anna Nagar accounts for more than the entire net commercial decline</h3>
+            <p>Anna Nagar recorded revenue and gross profit losses of 350,045.25 and 70,255.25 respectively, exceeding the overall declines of 217,297.50 and 40,725.50. Orders fell by 745 and units by 4,356. Revenue and gross profit growth at the remaining stores partially offset these losses. Anna Nagar is the highest-priority location for commercial recovery.</p>
+            <small>
+                Confidence: high
+            </small>
+            <p class="evidence">
+                OVERALL, STORE:S001, STORE:S002, STORE:S003, STORE:S004
+            </p>
+        </div>
+        
+        <div class="insight">
+            <h3>Lower visitor traffic is the dominant component of Anna Nagar&#x27;s order decline</h3>
+            <p>Visitor traffic fell from 4,393 to 3,322, a reduction of 1,071 visitors or 24.38%. Conversion declined from 63.42% to 61.44%, a reduction of 1.98 percentage points. Holding conversion at its previous level, the traffic reduction accounts arithmetically for approximately 679 of the 745 fewer orders. The underlying reason for the traffic decline remains unconfirmed.</p>
+            <small>
+                Confidence: high
+            </small>
+            <p class="evidence">
+                TRAFFIC:S003, STORE:S003
+            </p>
+        </div>
+        
+        <div class="insight">
+            <h3>Anna Nagar&#x27;s weakness appears localized within Chennai</h3>
+            <p>Velachery maintained broadly stable visitor traffic while improving conversion, revenue and gross profit. The divergence between the two Chennai stores supports investigating local conditions at Anna Nagar before attributing the decline to citywide demand. The comparison alone cannot establish the cause.</p>
+            <small>
+                Confidence: high
+            </small>
+            <p class="evidence">
+                STORE:S003, STORE:S004, TRAFFIC:S003, TRAFFIC:S004
+            </p>
+        </div>
+        
+        <div class="insight">
+            <h3>Commercial deterioration is primarily associated with fewer transactions</h3>
+            <p>Overall orders declined by 6.39% while revenue declined by 4.13%, indicating that average revenue per order increased. Gross profit declined by 3.86%, slightly less than revenue, indicating broadly stable gross margin performance. Transaction recovery deserves greater immediate attention than broad pricing or margin intervention.</p>
+            <small>
+                Confidence: high
+            </small>
+            <p class="evidence">
+                OVERALL
+            </p>
+        </div>
+        
+        <div class="insight">
+            <h3>Anna Nagar&#x27;s category declines are not consistently associated with declining recorded availability</h3>
+            <p>Grocery, Fruits, Dairy and Vegetables all experienced substantial commercial declines. Recorded availability improved by 1.79 percentage points for Fruits and 2.38 percentage points for Dairy, while declining by 1.19 percentage points for Grocery and 1.79 percentage points for Vegetables. This pattern is consistent with a broader store-level traffic problem. Aggregated availability measures cannot exclude commercially important product-level stockouts, differences in demand-weighted availability or other category-specific factors.</p>
+            <small>
+                Confidence: moderate
+            </small>
+            <p class="evidence">
+                TRAFFIC:S003, SALES:S003:Grocery, INVENTORY:S003:Grocery, SALES:S003:Fruits, INVENTORY:S003:Fruits, SALES:S003:Dairy, INVENTORY:S003:Dairy, SALES:S003:Vegetables, INVENTORY:S003:Vegetables
+            </p>
+        </div>
+        
+        <div class="insight">
+            <h3>Dairy is the largest category contributor to the overall revenue and gross profit declines</h3>
+            <p>Dairy recorded revenue and gross profit losses of 108,629.00 and 20,874.00 respectively, the largest absolute losses among the supplied categories. Its deterioration is concentrated at HSR Layout and Anna Nagar, where the contrasting traffic and availability patterns suggest different potential mechanisms requiring separate investigations.</p>
+            <small>
+                Confidence: high
+            </small>
+            <p class="evidence">
+                CATEGORY:Dairy, CATEGORY:FMCG, CATEGORY:Fruits, CATEGORY:Grocery, CATEGORY:Vegetables, SALES:S002:Dairy, SALES:S003:Dairy, INVENTORY:S002:Dairy, INVENTORY:S003:Dairy, TRAFFIC:S002, TRAFFIC:S003
+            </p>
+        </div>
+        
+        <div class="insight">
+            <h3>HSR Layout has a substantial recorded Dairy availability problem</h3>
+            <p>Recorded Dairy availability fell from 100% to 60.71% alongside declines of 26.79% in category orders, 29.93% in units, 28.29% in revenue and 28.07% in gross profit. Store-level traffic and orders remained broadly stable while total revenue increased by 6.91%. Restricted availability is a credible explanation for Dairy underperformance, although the evidence does not establish causality.</p>
+            <small>
+                Confidence: moderate
+            </small>
+            <p class="evidence">
+                STORE:S002, TRAFFIC:S002, SALES:S002:Dairy, INVENTORY:S002:Dairy, CATEGORY:Dairy
+            </p>
+        </div>
+        
+        <div class="insight">
+            <h3>Grocery represents the largest identified revenue loss at Anna Nagar</h3>
+            <p>Grocery recorded revenue and gross profit losses of 181,158.75 and 29,533.75 respectively, the largest absolute declines among the supplied Anna Nagar categories. Its 26.33% revenue decline closely followed the store&#x27;s 26.34% decline, making Grocery an important category for monitoring traffic recovery and investigating any remaining commercial weakness after adjusting for visitor traffic.</p>
+            <small>
+                Confidence: high
+            </small>
+            <p class="evidence">
+                STORE:S003, TRAFFIC:S003, SALES:S003:Grocery, SALES:S003:Fruits, SALES:S003:Dairy, SALES:S003:Vegetables, INVENTORY:S003:Grocery
+            </p>
+        </div>
+        
+        <div class="insight">
+            <h3>Indiranagar&#x27;s observed conversion decline warrants monitoring</h3>
+            <p>Visitor traffic increased by 1.94% while conversion fell from 63.43% to 61.89%, a decline of 1.54 percentage points. Orders declined by 0.53%, while revenue and gross profit increased, indicating that higher average transaction value compensated for fewer orders. Confidence is high in the observed directional change. Additional observations are required to determine whether the conversion decline exceeds normal trading variability or represents persistent deterioration.</p>
+            <small>
+                Confidence: high
+            </small>
+            <p class="evidence">
+                STORE:S001, TRAFFIC:S001
+            </p>
+        </div>
+        
+        </section>
+
+        <section>
+            <h2>Recommended Actions</h2>
+            
+        <div class="insight">
+            <span class="badge">
+                HIGH
+            </span>
+            <h3>Launch an Anna Nagar traffic recovery investigation. Validate visitor counting accuracy, review trading hours and local access conditions, and identify changes in customer acquisition activity. Pilot targeted local customer reactivation campaigns after validating the traffic decline and confirming which customer outcomes can be tracked.</h3>
+            <p><b>Owner:</b> Retail Operations and Local Marketing</p>
+            <p><b>KPI:</b> Primary outcome is incremental gross profit per eligible customer after campaign costs. Secondary measures include identifiable customer purchases, completed orders, incremental revenue and attributable visits where tracking is verified. Monitor aggregate visitor traffic as a contextual measure.</p>
+            <p><b>Test:</b> Establish a baseline using comparable trading days and independently validate visitor counts. Before launch, verify customer purchase and visit attribution capabilities. Randomly assign eligible customers to campaign and holdout groups where feasible. Measure incremental visits only if customer-level visit tracking is verified. Otherwise, use identifiable purchases and associated gross profit for the experimental comparison and treat aggregate footfall as contextual. If purchase attribution is also unavailable, establish a feasible controlled measurement design before launching the pilot. Use baseline variability, campaign costs and the minimum commercially worthwhile improvement to define the primary outcome&#x27;s minimum detectable effect, required sample size, statistical decision rule and minimum observation period in advance. Expand only if the measured benefit meets the predefined threshold and incremental gross profit exceeds campaign costs. Use Velachery as a contextual benchmark. Coordinate the campaign with Anna Nagar&#x27;s conversion and Grocery pilots through separate test periods or an explicitly designed joint experiment. Reconcile incremental benefits at store level before reporting total gains.</p>
+        </div>
+        
+        <div class="insight">
+            <span class="badge">
+                HIGH
+            </span>
+            <h3>Restore Dairy availability at HSR Layout through focused replenishment reviews, supplier fulfillment checks, shelf availability audits and revised ordering parameters for affected products.</h3>
+            <p><b>Owner:</b> Supply Chain, Dairy Category Management and Store Operations</p>
+            <p><b>KPI:</b> Primary outcome is incremental Dairy gross profit after incremental replenishment and wastage costs. Secondary measures include Dairy availability, category orders relative to store orders, units sold, stockout duration, wastage and total store gross profit.</p>
+            <p><b>Test:</b> Verify physical stock and shelf availability against recorded inventory. Establish product-level baselines and use observed variability, replenishment costs and the minimum commercially worthwhile improvement to predefine the minimum detectable effect, required number of independent product groups, minimum observation period covering relevant replenishment cycles, statistical decision rule and acceptable wastage threshold. Introduce revised replenishment procedures in staggered groups of comparable Dairy products where operationally feasible. Compare changes against products awaiting intervention while monitoring substitution and store-level gross profit. Expand if availability improves, the primary outcome meets the predefined commercial and statistical criteria, and wastage remains within the agreed limit. Reconcile category gains with store-level results to avoid counting substitution as incremental growth.</p>
+        </div>
+        
+        <div class="insight">
+            <span class="badge">
+                MEDIUM
+            </span>
+            <h3>Investigate Anna Nagar&#x27;s visitor conversion through targeted reviews of checkout queues, staffing coverage, product accessibility and customer assistance. Pilot changes addressing verified operational friction.</h3>
+            <p><b>Owner:</b> Store Operations and Customer Experience</p>
+            <p><b>KPI:</b> Primary outcome is visitor conversion rate. Secondary measures include completed orders, gross profit per visitor, checkout waiting time and incremental operating costs.</p>
+            <p><b>Test:</b> Collect comparable trading-period observations to estimate conversion variability. Before implementation, define the minimum commercially worthwhile conversion improvement, minimum detectable effect, required number of visitors and independent trading periods, minimum observation period and statistical decision rule. Alternate the selected operational change across comparable trading periods, randomizing the sequence where feasible and maintaining standard operations during control periods. Separate the pilot from traffic and Grocery interventions or use a joint design that can estimate their individual and combined effects. Retain changes only if conversion meets the predefined improvement criteria and incremental gross profit exceeds incremental operating costs. Reconcile benefits with the other Anna Nagar initiatives at store level.</p>
+        </div>
+        
+        <div class="insight">
+            <span class="badge">
+                MEDIUM
+            </span>
+            <h3>Prioritize Grocery in Anna Nagar&#x27;s category recovery review. Examine product-level availability, assortment and purchasing patterns, and pilot targeted corrections where performance remains weak after accounting for lower traffic.</h3>
+            <p><b>Owner:</b> Grocery Category Management and Store Operations</p>
+            <p><b>KPI:</b> Primary outcome is Grocery gross profit per visitor. Secondary measures include Grocery revenue per visitor, category orders relative to store orders, units per category order, product availability and total store gross profit.</p>
+            <p><b>Test:</b> Establish traffic-adjusted category baselines and identify underperforming product groups. Use baseline variability and implementation costs to predefine the minimum commercially worthwhile improvement, minimum detectable effect, required number of independent product groups and trading periods, minimum observation period and statistical decision rule. Apply verified assortment or availability corrections to selected groups and compare performance with matched unchanged groups. Coordinate timing with the traffic and conversion pilots to isolate incremental effects. Expand only if the primary outcome meets the predefined criteria and store-level gross profit improves after accounting for substitution and incremental costs. Reconcile estimated benefits with other Anna Nagar initiatives before aggregation.</p>
+        </div>
+        
+        <div class="insight">
+            <span class="badge">
+                MEDIUM
+            </span>
+            <h3>Monitor Indiranagar&#x27;s conversion rate over additional comparable trading periods and conduct a focused diagnostic. Test operational improvements if the decline persists or specific customer purchase barriers are verified, while protecting transaction value.</h3>
+            <p><b>Owner:</b> Indiranagar Store Management and Customer Experience</p>
+            <p><b>KPI:</b> Primary outcome is visitor conversion rate. Secondary measures include completed orders, average revenue per order, gross profit per visitor and incremental operating costs.</p>
+            <p><b>Test:</b> Collect additional observations to estimate normal trading variability and assess whether the observed conversion decline persists. Before any pilot, define the minimum commercially worthwhile conversion improvement, minimum detectable effect, required visitor sample and independent trading periods, minimum observation period, statistical decision rule and acceptable limits for changes in transaction value and gross profit per visitor. Compare matched trading periods with and without the selected operational intervention, randomizing assignment where feasible. Retain changes only if conversion meets the predefined improvement criteria, commercial safeguards are satisfied and incremental gross profit covers intervention costs. Use other stores&#x27; conversion trends as contextual benchmarks.</p>
+        </div>
+        
+        <div class="insight">
+            <span class="badge">
+                LOW
+            </span>
+            <h3>Review the commercial practices associated with HSR Layout&#x27;s overall growth and identify potentially transferable merchandising or basket-building practices for controlled pilots at other stores.</h3>
+            <p><b>Owner:</b> Commercial Analytics and Merchandising</p>
+            <p><b>KPI:</b> Primary outcome is incremental gross profit per order after implementation costs. Secondary measures include average revenue per order, units per order, conversion rate and total store gross profit.</p>
+            <p><b>Test:</b> Identify specific differences in merchandising or commercial execution before selecting a practice to replicate. Use baseline variability and implementation costs to predefine the minimum commercially worthwhile improvement, minimum detectable effect, required number of independent product groups or trading periods, minimum observation period, statistical decision rule and acceptable conversion change. Pilot the practice in comparable product groups or trading periods against unchanged controls. Coordinate with existing store initiatives to avoid overlapping treatment effects. Expand only if the primary outcome meets the predefined criteria, conversion remains within the agreed limit and store-level results support a positive incremental benefit.</p>
+        </div>
+        
+        </section>
+
+        <section>
+            <h2>Independent Review</h2>
+            <p>The strategy is numerically accurate, commercially well prioritized and appropriately cautious about causality. The evidence supports prioritizing Anna Nagar traffic recovery and HSR Layout Dairy availability. The recommendations include credible measurement safeguards, commercial decision criteria and explicit provisions against double-counting. Minor refinements would improve the precision of the stated limitations and experimental designs. No blocking issues were identified.</p>
+            <ul><li>Describe the evidence as covering two comparison periods and explicitly acknowledge that their duration, calendar alignment and trading-day comparability are unverified.</li><li>Specify randomized intervention assignment among comparable eligible product groups where feasible. Otherwise, verify pre-intervention trends, document selection criteria and account for regression to the mean and cross-group substitution.</li><li>Define incremental gross profit before campaign costs and net incremental benefit after campaign costs separately. Apply campaign costs once and express the expansion threshold consistently on the selected basis.</li></ul>
+        </section>
+
+        <section>
+            <h2>Analytical Limitations</h2>
+            <ul><li>The evidence covers consecutive comparison periods only. Seasonality, holiday effects and longer-term commercial trends cannot be isolated.</li><li>The supplied evidence is observational. Relationships between traffic, conversion, availability and commercial performance do not establish underlying causes.</li><li>Confidence in observed directional changes does not establish statistical significance or persistence. The available observations cannot establish whether smaller conversion changes, particularly at Indiranagar, exceed normal trading variability.</li><li>Visitor counting accuracy, store opening hours, local disruption, competitive activity and marketing exposure cannot be verified from the supplied evidence.</li><li>Traffic evidence contains aggregate visitor counts. Customer-level visit attribution, purchase identification and campaign tracking capabilities require verification before experimental outcomes can be assigned to customer groups.</li><li>Inventory availability is aggregated by store and category. Product-level stockouts, shelf availability, stockout duration and demand-weighted availability are unavailable.</li><li>Store-category evidence is incomplete, limiting comprehensive analysis of category performance across locations.</li><li>Category order counts may overlap because individual transactions can contain multiple categories. They should not be added to estimate overall order losses.</li><li>Store-level and category-level declines represent overlapping views of commercial performance and should not be combined as independent financial losses.</li><li>Pricing, promotional activity, product mix, customer behavior, wastage and incremental intervention costs are unavailable, preventing reliable financial impact forecasts.</li><li>The evidence is insufficient to establish defensible numerical minimum detectable effects, sample-size requirements, minimum observation periods or commercial decision thresholds. These must be calculated and documented before each pilot using appropriate baseline variability, intervention costs, experimental design and business objectives.</li><li>The proposed control groups and testing methods require operational validation. Differences between stores may limit their suitability as direct experimental controls.</li><li>Concurrent interventions may interact or affect the same transactions. Separate test periods or appropriately designed joint experiments are required to estimate individual effects. Incremental benefits must be reconciled at store level to prevent double-counting.</li></ul>
+        </section>
+
+        <section>
+            <h2>System Execution</h2>
+            <table>
+                <tr><td>Data quality</td>
+                    <td>99.9969%</td></tr>
+                <tr><td>Execution duration</td>
+                    <td>193.14 seconds</td></tr>
+                <tr><td>Total tokens</td>
+                    <td>79,527</td></tr>
+                <tr><td>LLM calls</td>
+                    <td>4</td></tr>
+                <tr><td>Revision attempts</td>
+                    <td>1</td></tr>
+                <tr><td>Human inputs requested</td>
+                    <td>0</td></tr>
+                <tr><td>Fault injected</td>
+                    <td>True</td></tr>
+                <tr><td>Fault detected</td>
+                    <td>True</td></tr>
+            </table>
+        </section>
+
+        <p class="label">
+            Synthetic retail data · Run 20261230T175354_313867
+            · Recommendations require human approval.
+        </p>
+    </main>
+    </body>
+    </html>
+    
